@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuyNguyenDev - Một lập trình viên</title>
+</head>
+<body>
+  <p id="demo-text">Xin chào đến với bài học đầu tiên </p>
+
+  <script>
+    const updateTextStyles = () =>{
+      document.getElementById('demo-text').style.color = 'white'
+      document.getElementById('demo-text').style.backgroundColor = 'red'
+      document.getElementById('demo-text').style.fontSize = '100px'
+    }
+   
+   
+  </script>
+  <button type="button" onclick="updateTextStyles()">Update Text styles</button>
+  <hr>
+
+  <script>
+    const setAura = (action) => {
+      let aura_image = "assets/aqua.png"
+      if (action == 'on'){
+        aura_image = "assets/aqua-aura.png"
+      }
+      document.getElementById('demo-aura').src = aura_image
+    }
+  </script>
+  <img id="demo-aura" src="assets/aqua.png" alt="aqua" width="400" height="360">
+  <p>
+    <button type="button" onclick="setAura()">Aura-off</button>
+    <button type="button" onclick="setAura('on')">Aura-on</button>
+
+
+  </p>
+</body>
+</html>
