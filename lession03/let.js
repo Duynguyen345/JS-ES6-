@@ -1,0 +1,23 @@
+/** -----------LET----------- */
+// Hoisting: Biến khai báo bằng let cũng được hoisted (di chuyển lên đầu phạm vi khối (scope) của nó) 
+// nhưng lại không được khởi tạo giá trị mặc định ban đầu nào cả. Nên không thể sử dụng biến trước khi khai báo.
+
+// Khai báo
+
+// Tái khai báo: Không thể tái khai báo cùng một biến nhiều lần với let
+
+// Gán lại: Có thể giá trị của biến let
+// khi khai báo nó mà không gặp lỗi
+// console.log('nameLet: ',nameLet)
+
+// // Khai báo biến 
+// let nameLet = 'DuyNguyenDEv'
+// console.log('nameLet: ',nameLet)
+
+// // tái khai báo:
+// let nameLet = 'DuyNguyenDev - Một lập trình viên'
+// console.log('nameLet: ',nameLet)
+
+// // Gán lại: 
+// nameLet = 'DuyNguyenDev - website'
+// console.log('nameLet: ',nameLet)
